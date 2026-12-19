@@ -44,7 +44,7 @@
     "hapi-pino": "13.0.0",
     "hapi-pulse": "4.0.0",
     "joi": "18.3.1",
-    "nodemailer": "9.1.1",
+    "nodemailer": "10.6.6",
     "nunjucks": "3.2.4",
     "pg": "8.7.3",
     "pg-hstore": "2.3.4",
